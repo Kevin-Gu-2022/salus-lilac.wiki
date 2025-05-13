@@ -60,8 +60,6 @@ These are unprocessed values directly acquired from sensors, devices, and user i
 
 **Abstraction**: Isolated facts with no inherent context — just raw input streams.
 
----
-
 ## 🟢 2. INFORMATION – Structured data with contextual meaning
 
 This is data organized, labeled, and timestamped to describe events within the system.
@@ -77,8 +75,6 @@ This is data organized, labeled, and timestamped to describe events within the s
 
 **Abstraction**: Data has now been filtered and labeled to represent distinct, interpretable system events.
 
----
-
 ## 🟠 3. KNOWLEDGE – Interpreted patterns and causal relationships
 
 At this level, the system understands why things are happening, combining multiple pieces of information to derive operational logic.
@@ -92,8 +88,6 @@ At this level, the system understands why things are happening, combining multip
 - Detecting anomalies: e.g., image captured but no corresponding Bluetooth device
 
 **Abstraction**: Information is now interpreted with meaning, linked across time and components to generate operational insights.
-
----
 
 ## 🔴 4. WISDOM – Strategic response, decision-making, and system autonomy
 
