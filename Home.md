@@ -45,10 +45,10 @@ The dashboard is the user interface that provides a comprehensive view of the sy
   - Connected to the base node (B-L475E-IOT01A) via **two GPIO pins**: 
     - `TRIG`: Sends a 10 µs pulse
     - `ECHO`: Measures time of return signal
-  - Sampling frequency: ~200–500 ms
+  - Sampling frequency: ~40 Hz
   - Distance is computed as:  
-    `distance (cm) = (echo_time_in_microseconds × 0.0343) / 2`
-  - Triggers authentication when the measured distance is below a configured threshold (e.g < 50 cm)
+    `distance (cm) = = (high level time×velocity of sound (340M/S) / 2`
+  - Triggers authentication when the measured distance is below a configured threshold (e.g < 4m)
 
 ### 2. Magnetometer Sensor (LIS3MDL on B-L475E-IOT01A)
 - **Purpose**: Detects abnormal changes in the magnetic field indicating enclosure tampering or magnetic interference.
