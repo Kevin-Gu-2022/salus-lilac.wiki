@@ -47,7 +47,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
     - `ECHO`: Measures time of return signal
   - Sampling frequency: ~40 Hz
   - Distance is computed as:  
-    `distance (cm) = = (high level time×velocity of sound (340M/S) / 2`
+    `distance (cm) = (high level time×velocity of sound (340M/S) / 2`
   - Triggers authentication when the measured distance is below a configured threshold (e.g < 4m)
 
 ### 2. Magnetometer Sensor (LIS3MDL on B-L475E-IOT01A)
