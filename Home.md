@@ -36,7 +36,44 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 
 ## System Overview
 
-## System Integration
+## Sensor Integration
+## 1. Ultrasonic Distance Sensor – HC-SR04
+- **Purpose**: Detects the presence of a person near the entry point by measuring echo time of ultrasonic waves.
+- **Data Type**: Distance in centimeters (float)
+- **Integration**:
+  - Mounted above or beside the entrance door.
+  - Connected to the base node (B-L475E-IOT01A) via **two GPIO pins**: 
+    - `TRIG`: Sends a 10 µs pulse
+    - `ECHO`: Measures time of return signal
+  - Sampling frequency: ~200–500 ms
+  - Distance is computed as:  
+    `distance (cm) = (echo_time_in_microseconds × 0.0343) / 2`
+  - Triggers authentication when the measured distance is below a configured threshold (e.g < 50 cm)
+
+## 2. Magnetometer Sensor – LIS3MDL on B-L475E-IOT01A
+- **Purpose**: Detects abnormal changes in the magnetic field indicating enclosure tampering or magnetic interference.
+- **Data Type**: 3-axis magnetic field vector (X, Y, Z) in microtesla (µT)
+- **Integration**:
+  - Onboard to the STMicroelectronics B-L475E-IOT01A Discovery Board
+  - Communicates over **I2C** with the STM32 microcontroller
+  - Accessed via **Zephyr's `sensor` API**
+  - Sampled periodically or interrupt-based (e.g. 5–10 Hz)
+  - Threshold-based anomaly detection for:
+    - Enclosure tampering
+    - Magnetic lock manipulation
+    - Strong electromagnetic interference
+
+## 3. ESP32-CAM (Camera Node)
+- **Purpose**: Captures images during access attempts for audit and verification.
+- **Data Type**: JPEG image (binary or base64)
+- **Integration**:
+  - Functions as a separate **Wi-Fi camera node**
+  - Triggered by an **MQTT message (`camera/capture`)** from the base node
+  - Sends image over MQTT or HTTP POST to a cloud dashboard or server
+  - Can support:
+    - Timestamp overlays
+    - Basic image filtering
+    - Facial verification (optional extension)
 
 ## Wireless Network Communications
 
