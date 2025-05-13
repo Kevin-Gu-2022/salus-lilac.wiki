@@ -24,6 +24,9 @@ Both sensors communicate with the base node via MQTT, sending real-time data use
 #### Camera Node
 The camera node captures images of visitors during interaction with the base node. Upon each access attempt - whether successful or failed - the base node sends an MQTT signal to the camera node to trigger image capture. These images are forwarded to the web dashboard to provide visual verification and strengthen the audit trail. The camera operates independently of user input, ensuring consistent event logging without requiring manual triggers.
 
+#### Actuators (Servo Motor and Speaker)
+The system includes a servo motor and a speaker to provide physical and auditory feedback during access events. The servo motor controls the entrance opening mechanism, unlocking it upon successful authentication. The speaker emits confirmation tones for successful entries or warning sounds on failed attempts or tampering. Control signals are sent from the base node via GPIO/PWM, ensuring coordinated and immediate response to access events.
+
 #### Web Dashboard
 The dashboard is the user interface that provides a comprehensive view of the system's status and event history. It displays real-time information about system status, including whether the door is locked or unlocked, any failed access attempts, and tampering events. Since all interactions are logged on the blockchain, the dashboard allows administrators to review immutable records of every event. This ensures full transparency and provides a secure, auditable trail of all access activity.
 
