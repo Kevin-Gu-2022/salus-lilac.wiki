@@ -1,7 +1,11 @@
-# CSSE4011 Final Project - Smart Entry System with Sensor-Triggered Blockchain Logging
+# Smart Entry System with Sensor-Triggered Blockchain Logging<br>*Salus-Lilac*, CSSE4011 Final Project
 
-### Group Members
-Kevin Gu, Lachlan Chun, Xinlin Zhong
+## Team & Contribution
+#### Kevin Gu
+
+#### Lachlan Chun
+
+#### Xinlin Zhong
 
 ## Project Description
 The **Smart Entry System** is a secure and intelligent access control solution designed to enhance safety and convenience across a range of settings – including homes, offices, warehouses, and other secured environments. The system combines embedded sensor nodes, Bluetooth-based user authentication, MQTT-based sensor communication, and blockchain-backed event logging to create a tamper-resistant and verifiable method of entry.
@@ -30,12 +34,16 @@ The system includes a servo motor and a speaker to provide physical and auditory
 #### Web Dashboard
 The dashboard is the user interface that provides a comprehensive view of the system's status and event history. It displays real-time information about system status, including whether the door is locked or unlocked, any failed access attempts, and tampering events. Since all interactions are logged on the blockchain, the dashboard allows administrators to review immutable records of every event. This ensures full transparency and provides a secure, auditable trail of all access activity.
 
-## Project Block Diagram
-
-## DIKW Pyramid Abstraction
+## System Overview
 
 ## System Integration
 
 ## Wireless Network Communications
 
+## Algorithm Schemes
+
+## DIKW Pyramid Abstraction
+
 ## Deliverables and Key Performance Indicators
+
+## Project Management
