@@ -100,7 +100,7 @@ At this level, the system understands why things are happening, combining multip
 
 **Abstraction**: Information is now interpreted with meaning, linked across time and components to generate operational insights.
 
-## 4. WISDOM – Strategic response, decision-making, and system autonomy
+## 4. WISDOM – Strategic response, decision-making and system autonomy
 
 This is the highest layer, where the system or administrator makes proactive, intelligent decisions based on interpreted knowledge, enabling adaptive behavior, policy enforcement, and long-term system improvement.
 
