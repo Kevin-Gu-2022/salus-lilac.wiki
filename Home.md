@@ -47,3 +47,5 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## Deliverables and Key Performance Indicators
 
 ## Project Management
+
+## Required Equipment
