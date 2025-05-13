@@ -44,6 +44,70 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 
 ## DIKW Pyramid Abstraction
 ![DIKW Hierarchy](https://i.snipboard.io/LsTrme.jpg)
+## 🔵 1. DATA – Raw signals collected from the system
+
+These are unprocessed values directly acquired from sensors, devices, and user interactions.
+
+- Bluetooth MAC addresses detected by the base node  
+- Distance readings from the ultrasonic sensor  
+- Magnetic field values from the magnetometer  
+- Captured JPEG image bytes from the camera node  
+- GPIO events: button presses, servo PWM status  
+- User-entered passcodes on the mobile node  
+- MQTT payloads exchanged between base, sensor, and camera nodes  
+- Timestamps generated upon each interaction  
+- Number of failed login attempts tracked
+
+**Abstraction**: Isolated facts with no inherent context — just raw input streams.
+
+---
+
+## 🟢 2. INFORMATION – Structured data with contextual meaning
+
+This is data organized, labeled, and timestamped to describe events within the system.
+
+- “Visitor detected at 18:04:12” (ultrasonic threshold exceeded)  
+- “Bluetooth connection established with device AA:BB:CC:DD:EE:FF”  
+- “Passcode entered incorrectly (Attempt 2 of 3)”  
+- “Door unlocked via servo motor (user: Alice)”  
+- “Camera image captured during access attempt”  
+- “Magnetometer deviation suggests physical tampering”  
+- “MQTT event: proximity sensor triggered door authentication sequence”  
+- “Blockchain entry logged: success | user=Alice | time=18:04 | image_hash=XYZ”
+
+**Abstraction**: Data has now been filtered and labeled to represent distinct, interpretable system events.
+
+---
+
+## 🟠 3. KNOWLEDGE – Interpreted patterns and causal relationships
+
+At this level, the system understands why things are happening, combining multiple pieces of information to derive operational logic.
+
+- Correlating a specific MAC address with a user profile and known behavior  
+- Recognizing 3 consecutive failed passcode attempts as a probable intrusion  
+- Identifying tampering from sustained magnetic field anomalies + no authentication attempt  
+- Learning access behavior patterns (e.g., Bob accesses warehouse daily at 8:30 AM)  
+- Correlating ultrasonic + Bluetooth + passcode = valid access event  
+- Associating camera image hashes with specific access attempts for traceability  
+- Detecting anomalies: e.g., image captured but no corresponding Bluetooth device
+
+**Abstraction**: Information is now interpreted with meaning, linked across time and components to generate operational insights.
+
+---
+
+## 🔴 4. WISDOM – Strategic response, decision-making, and system autonomy
+
+This is the layer where the system or administrator can act intelligently using insights from knowledge.
+
+- Automatically revoke access for a user after suspicious behavior (e.g., multiple failures + tampering)  
+- Send immediate alert to admin dashboard with captured image and user/device data  
+- Enforce time-restricted access windows based on learned patterns  
+- Update blockchain with both event outcome and evidence (sensor values + images) for audit integrity  
+- Switch to lockout mode after magnetic tampering, disabling all authentication until reset  
+- Recommend passcode reset policy based on historical credential exposure  
+- Use behavioral metrics to identify insider threats or misuse (e.g., valid access attempts outside normal time)
+
+**Abstraction**: Knowledge is now applied to automate decisions, enforce security policies, and adapt system behavior — adding real-world value.
 
 ## Deliverables and Key Performance Indicators
 
