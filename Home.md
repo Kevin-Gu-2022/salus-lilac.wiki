@@ -37,7 +37,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## System Overview
 
 ## Sensor Integration
-### 1. Ultrasonic Distance Sensor – HC-SR04
+### 1. Ultrasonic Distance Sensor (HC-SR04)
 - **Purpose**: Detects the presence of a person near the entry point by measuring echo time of ultrasonic waves.
 - **Data Type**: Distance in centimeters (float)
 - **Integration**:
@@ -50,7 +50,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
     `distance (cm) = (echo_time_in_microseconds × 0.0343) / 2`
   - Triggers authentication when the measured distance is below a configured threshold (e.g < 50 cm)
 
-### 2. Magnetometer Sensor – LIS3MDL on B-L475E-IOT01A
+### 2. Magnetometer Sensor (LIS3MDL on B-L475E-IOT01A)
 - **Purpose**: Detects abnormal changes in the magnetic field indicating enclosure tampering or magnetic interference.
 - **Data Type**: 3-axis magnetic field vector (X, Y, Z) in microtesla (µT)
 - **Integration**:
