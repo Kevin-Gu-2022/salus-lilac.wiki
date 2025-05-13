@@ -67,18 +67,21 @@ These are unprocessed values directly acquired from sensors, devices and user in
 
 ## 2. INFORMATION – Structured data with contextual meaning
 
-This is data organized, labeled, and timestamped to describe events within the system.
+This is raw data that has been processed, labeled, and timestamped to describe meaningful events and interactions within the system.
 
-- “Visitor detected at 18:04:12” (ultrasonic threshold exceeded)  
-- “Bluetooth connection established with device AA:BB:CC:DD:EE:FF”  
-- “Passcode entered incorrectly (Attempt 2 of 3)”  
-- “Door unlocked via servo motor (user: Alice)”  
-- “Camera image captured during access attempt”  
-- “Magnetometer deviation suggests physical tampering”  
-- “MQTT event: proximity sensor triggered door authentication sequence”  
-- “Blockchain entry logged: success | user=Alice | time=18:04 | image_hash=XYZ”
+- “Visitor presence detected at 18:05:12” — triggered by ultrasonic sensor crossing proximity threshold
+- “Bluetooth connection established with authorized device AA:BB:CC:DD:EE:FF” — confirmed MAC match from whitelist
+- “Passcode entry failed: Attempt 2 of 3” — incorrect input received from mobile node keypad
+- “Access granted: Servo motor activated to unlock door for user ‘Matt’ at 18:05:12” — verified MAC address + correct user passcode 
+- “Image captured during authentication attempt” — camera node triggered via MQTT on access event 
+- “Magnetometer anomaly detected at 18:05:15” — potential tampering (magnetic interference above threshold) 
+- “MQTT message received: 'door_auth_init' published by proximity sensor node” — event triggered by ultrasonic detection
+- “Blockchain log entry created: access=granted | user=Matt | time=18:05:12 | image_hash=abc123” — permanent and immutable log stored
+- “Mobile node connected successfully over Bluetooth and began passcode transmission” — authenticated transport channel established
+- “Speaker tone ID: 01 (success chime) played for 2s” — auditory feedback aligned with access result
+- “Admin user 'Matt' updated user list at 18:10:05” — configuration event logged to blockchain with timestamp
 
-**Abstraction**: Data has now been filtered and labeled to represent distinct, interpretable system events.
+**Abstraction**: Data has been structured into discrete, meaningful events that the system can use for decision-making, traceability, and real-time monitoring.
 
 ## 3. KNOWLEDGE – Interpreted patterns and causal relationships
 
