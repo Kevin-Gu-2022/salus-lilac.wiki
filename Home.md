@@ -87,27 +87,34 @@ This is raw data that has been processed, labeled, and timestamped to describe m
 
 At this level, the system understands why things are happening, combining multiple pieces of information to derive operational logic.
 
-- Correlating a specific MAC address with a user profile and known behavior  
+- Correlating each detected Bluetooth MAC address with a stored user profile and assigned access permissions
 - Recognizing 3 consecutive failed passcode attempts as a probable intrusion  
-- Identifying tampering from sustained magnetic field anomalies + no authentication attempt  
-- Learning access behavior patterns (e.g., Bob accesses warehouse daily at 8:30 AM)  
-- Correlating ultrasonic + Bluetooth + passcode = valid access event  
+- Identifying tampering from sustained magnetic field anomalies in the absence of any Bluetooth connection or passcode input
+- Learning time-based access behaviors (e.g. Matt accesses his office daily at 8:30 AM)  
+- Correlating ultrasonic presence detection + authorized Bluetooth connection + valid passcode input = valid access event  
 - Associating camera image hashes with specific access attempts for traceability  
-- Detecting anomalies: e.g., image captured but no corresponding Bluetooth device
+- Detecting anomalies: e.g. image capture without a matching MAC address or keypad input, suggesting unauthorized presence
+- Linking speaker tone feedback to authentication outcomes to reinforce user interaction behavior
+- Matching admin configuration changes (e.g. user list updates) with timestamps and logged blockchain transactions
+- Analyzing failed authentication trends across multiple users or time periods to detect patterns of misuse or probing
 
 **Abstraction**: Information is now interpreted with meaning, linked across time and components to generate operational insights.
 
 ## 4. WISDOM – Strategic response, decision-making, and system autonomy
 
-This is the layer where the system or administrator can act intelligently using insights from knowledge.
+This is the highest layer, where the system or administrator makes proactive, intelligent decisions based on interpreted knowledge, enabling adaptive behavior, policy enforcement, and long-term system improvement.
 
-- Automatically revoke access for a user after suspicious behavior (e.g., multiple failures + tampering)  
+- Automatically revoke or suspend access privileges for users exhibiting suspicious behavior, such as repeated failed authentications combined with tampering indicators 
 - Send immediate alert to admin dashboard with captured image and user/device data  
-- Enforce time-restricted access windows based on learned patterns  
+- Dynamically enforce access windows by restricting entry to known usage patterns (e.g. authorized time-of-day ranges per user)  
 - Update blockchain with both event outcome and evidence (sensor values + images) for audit integrity  
-- Switch to lockout mode after magnetic tampering, disabling all authentication until reset  
+- Trigger system lockdown mode upon confirmed tampering (e.g. sustained magnetometer anomaly), blocking all access attempts until manually reset
 - Recommend passcode reset policy based on historical credential exposure  
-- Use behavioral metrics to identify insider threats or misuse (e.g., valid access attempts outside normal time)
+- Use behavioral metrics to identify insider threats or misuse (e.g. valid access attempts outside normal time)
+- Trigger extended image capture or re-capture when entry patterns deviate from normal authentication behavior
+- Dynamically adjust sensor thresholds based on environmental feedback, time of day or sensor calibration drift  
+- Generate periodic system health and security summaries to notify administrators of anomalies or policy violations  
+- Restrict temporary user accounts to single-use or tightly time-bound MAC/device configurations  
 
 **Abstraction**: Knowledge is now applied to automate decisions, enforce security policies, and adapt system behavior — adding real-world value.
 
