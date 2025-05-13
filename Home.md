@@ -68,14 +68,14 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 - **Data Type**: JPEG image (binary or base64-encoded)
 - **Integration**:
   - Operates as a standalone **Wi-Fi-enabled camera node**
-  - Subscribes to an MQTT topic (e.g., `camera/capture`)
+  - Subscribes to an MQTT topic (e.g. `camera/capture`)
   - Triggered by the base node under the following conditions:
     - A visitor is detected by the **ultrasonic sensor** (proximity threshold met)
     - An **access attempt** is in progress (authorized or unauthorized)
     - An **invalid passcode** is entered
     - A **Bluetooth MAC mismatch** or **unauthorized user** is detected
     - A **tampering event** is inferred from the **magnetometer sensor**
-  - Publishes the captured JPEG image via MQTT to the web dashboard or monitoring service
+  - Publishes the captured JPEG image via MQTT to the web dashboard
   - Supports optional features:
     - Timestamp overlays on images
     - Basic image compression and filtering
