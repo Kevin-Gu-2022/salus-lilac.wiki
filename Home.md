@@ -46,17 +46,22 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ![DIKW Hierarchy](https://i.snipboard.io/LsTrme.jpg)
 ## 1. DATA – Raw signals collected from the system
 
-These are unprocessed values directly acquired from sensors, devices, and user interactions.
+These are unprocessed values directly acquired from sensors, devices and user interactions.
 
-- Bluetooth MAC addresses detected by the base node  
-- Distance readings from the ultrasonic sensor  
-- Magnetic field values from the magnetometer  
-- Captured JPEG image bytes from the camera node  
-- GPIO events: button presses, servo PWM status  
-- User-entered passcodes on the mobile node  
-- MQTT payloads exchanged between base, sensor, and camera nodes  
-- Timestamps generated upon each interaction  
-- Number of failed login attempts tracked
+- Bluetooth MAC addresses detected by the base node from the mobile node (authorised user)
+- User configuration records on the base node: MAC address, alias, passcode, and access status
+- Distance measurements from the ultrasonic sensor  
+- Magnetic field strength value from the magnetometer sensor   
+- Captured JPEG image bytes from the camera node (ESP32-CAM)
+- Servo PWM values and lock/unlock direction
+- Keystrokes (passcode digits) from the mobile node (M5Stack Core2 keypad interface) 
+- Raw MQTT packets (topics and payloads) exchanged between base, sensor, and camera nodes
+- Bluetooth connection status flags (connected/disconnected) between base and mobile nodes
+- Number of failed authentication attempts tracked
+- Speaker activation data: tone ID and playback duration
+- Raw blockchain transaction data (event hash, timestamp)
+- Servo motor and speaker actuation signals
+- Admin user records: user ID, registered MAC address, and assigned role
 
 **Abstraction**: Isolated facts with no inherent context — just raw input streams.
 
