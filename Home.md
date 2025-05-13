@@ -90,7 +90,7 @@ At this level, the system understands why things are happening, combining multip
 - Correlating each detected Bluetooth MAC address with a stored user profile and assigned access permissions
 - Recognizing 3 consecutive failed passcode attempts as a probable intrusion  
 - Identifying tampering from sustained magnetic field anomalies in the absence of any Bluetooth connection or passcode input
-- Learning time-based access behaviors (e.g. Matt accesses his office daily at 8:30am)  
+- Learning time-based access behaviors (e.g. Matt accesses the office daily at 8:30am)  
 - Correlating ultrasonic presence detection + authorized Bluetooth connection + valid passcode input = valid access event  
 - Associating camera image hashes with specific access attempts for traceability  
 - Detecting anomalies: e.g. image capture without a matching MAC address or keypad input, suggesting unauthorized presence
