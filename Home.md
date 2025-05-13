@@ -43,7 +43,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## Algorithm Schemes
 
 ## DIKW Pyramid Abstraction
-![DIKW Hierarchy](https://wisdomjunkie.blog/wp-content/uploads/2017/04/dikw.png)
+![DIKW Hierarchy](https://i.snipboard.io/LsTrme.jpg)
 
 ## Deliverables and Key Performance Indicators
 
