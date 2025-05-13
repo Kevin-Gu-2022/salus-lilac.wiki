@@ -44,6 +44,10 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 
 ## DIKW Pyramid Abstraction
 ![DIKW Hierarchy](https://i.snipboard.io/LsTrme.jpg)
+
+## Scenario: Smart Entry System in Office/Warehouse/Home
+A secure and intelligent entry system uses sensors, Bluetooth, passcode authentication and blockchain logging to manage access for authorized users like employees or residents. The system monitors presence, authenticates users, captures images, logs events and responds autonomously to ensure both security and traceability.
+
 ## 1. DATA – Raw signals collected from the system
 
 These are unprocessed values directly acquired from sensors, devices and user interactions.
