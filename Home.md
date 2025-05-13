@@ -37,7 +37,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## System Overview
 
 ## Sensor Integration
-## 1. Ultrasonic Distance Sensor – HC-SR04
+### 1. Ultrasonic Distance Sensor – HC-SR04
 - **Purpose**: Detects the presence of a person near the entry point by measuring echo time of ultrasonic waves.
 - **Data Type**: Distance in centimeters (float)
 - **Integration**:
@@ -50,7 +50,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
     `distance (cm) = (echo_time_in_microseconds × 0.0343) / 2`
   - Triggers authentication when the measured distance is below a configured threshold (e.g < 50 cm)
 
-## 2. Magnetometer Sensor – LIS3MDL on B-L475E-IOT01A
+### 2. Magnetometer Sensor – LIS3MDL on B-L475E-IOT01A
 - **Purpose**: Detects abnormal changes in the magnetic field indicating enclosure tampering or magnetic interference.
 - **Data Type**: 3-axis magnetic field vector (X, Y, Z) in microtesla (µT)
 - **Integration**:
@@ -63,7 +63,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
     - Magnetic lock manipulation
     - Strong electromagnetic interference
 
-## 3. ESP32-CAM (Camera Node)
+### 3. ESP32-CAM (Camera Node)
 - **Purpose**: Captures images during access attempts for audit and verification.
 - **Data Type**: JPEG image (binary or base64)
 - **Integration**:
@@ -82,10 +82,10 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## DIKW Pyramid Abstraction
 ![DIKW Hierarchy](https://i.snipboard.io/LsTrme.jpg)
 
-## Scenario: Smart Entry System in Office/Warehouse/Home
+### Scenario: Smart Entry System in Office/Warehouse/Home
 A secure and intelligent entry system uses sensors, Bluetooth, passcode authentication and blockchain logging to manage access for authorized users like employees or residents. The system monitors presence, authenticates users, captures images, logs events and responds autonomously to ensure both security and traceability.
 
-## 1. DATA – Raw signals collected from the system
+### 1. DATA – Raw signals collected from the system
 
 These are unprocessed values directly acquired from sensors, devices and user interactions.
 
@@ -106,7 +106,7 @@ These are unprocessed values directly acquired from sensors, devices and user in
 
 **Abstraction**: Isolated facts with no inherent context — just raw input streams.
 
-## 2. INFORMATION – Structured data with contextual meaning
+### 2. INFORMATION – Structured data with contextual meaning
 
 This is raw data that has been processed, labeled and timestamped to describe meaningful events and interactions within the system.
 
@@ -124,7 +124,7 @@ This is raw data that has been processed, labeled and timestamped to describe me
 
 **Abstraction**: Data has been structured into discrete, meaningful events that the system can use for decision-making, traceability and real-time monitoring.
 
-## 3. KNOWLEDGE – Interpreted patterns and causal relationships
+### 3. KNOWLEDGE – Interpreted patterns and causal relationships
 
 At this level, the system understands why things are happening, combining multiple pieces of information to derive operational logic.
 
@@ -141,7 +141,7 @@ At this level, the system understands why things are happening, combining multip
 
 **Abstraction**: Information is now interpreted with meaning, linked across time and components to generate operational insights.
 
-## 4. WISDOM – Strategic response, decision-making and system autonomy
+### 4. WISDOM – Strategic response, decision-making and system autonomy
 
 This is the highest layer, where the system or administrator makes proactive, intelligent decisions based on interpreted knowledge, enabling adaptive behavior, policy enforcement and long-term system improvement.
 
