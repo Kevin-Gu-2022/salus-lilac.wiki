@@ -81,7 +81,7 @@ This is raw data that has been processed, labeled, and timestamped to describe m
 - “Speaker tone ID: 01 (success chime) played for 2s” — auditory feedback aligned with access result
 - “Admin user 'Matt' updated user list at 18:10:05” — configuration event logged to blockchain with timestamp
 
-**Abstraction**: Data has been structured into discrete, meaningful events that the system can use for decision-making, traceability, and real-time monitoring.
+**Abstraction**: Data has been structured into discrete, meaningful events that the system can use for decision-making, traceability and real-time monitoring.
 
 ## 3. KNOWLEDGE – Interpreted patterns and causal relationships
 
@@ -102,7 +102,7 @@ At this level, the system understands why things are happening, combining multip
 
 ## 4. WISDOM – Strategic response, decision-making and system autonomy
 
-This is the highest layer, where the system or administrator makes proactive, intelligent decisions based on interpreted knowledge, enabling adaptive behavior, policy enforcement, and long-term system improvement.
+This is the highest layer, where the system or administrator makes proactive, intelligent decisions based on interpreted knowledge, enabling adaptive behavior, policy enforcement and long-term system improvement.
 
 - Automatically revoke or suspend access privileges for users exhibiting suspicious behavior, such as repeated failed authentications combined with tampering indicators 
 - Send immediate alert to admin dashboard with captured image and user/device data  
