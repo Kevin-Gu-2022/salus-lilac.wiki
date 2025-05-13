@@ -64,16 +64,23 @@ The dashboard is the user interface that provides a comprehensive view of the sy
     - Strong electromagnetic interference
 
 ### 3. ESP32-CAM (Camera Node)
-- **Purpose**: Captures images during access attempts for audit and verification.
-- **Data Type**: JPEG image (binary or base64)
+- **Purpose**: Captures images for visual verification, auditing and traceability in response to any potential access-related event.
+- **Data Type**: JPEG image (binary or base64-encoded)
 - **Integration**:
-  - Functions as a separate **Wi-Fi camera node**
-  - Triggered by an **MQTT message (`camera/capture`)** from the base node
-  - Sends image over MQTT or HTTP POST to a cloud dashboard or server
-  - Can support:
-    - Timestamp overlays
-    - Basic image filtering
-    - Facial verification (optional extension)
+  - Operates as a standalone **Wi-Fi-enabled camera node**
+  - Subscribes to an MQTT topic (e.g., `camera/capture`)
+  - Triggered by the base node under the following conditions:
+    - A visitor is detected by the **ultrasonic sensor** (proximity threshold met)
+    - An **access attempt** is in progress (authorized or unauthorized)
+    - An **invalid passcode** is entered
+    - A **Bluetooth MAC mismatch** or **unauthorized user** is detected
+    - A **tampering event** is inferred from the **magnetometer sensor**
+  - Publishes the captured JPEG image via MQTT to the web dashboard or monitoring service
+  - Supports optional features:
+    - Timestamp overlays on images
+    - Basic image compression and filtering
+    - Facial detection or recognition (optional advanced extension)
+    - Logging image metadata (user ID, timestamp, event type) alongside blockchain entries
 
 ## Wireless Network Communications
 
