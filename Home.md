@@ -67,7 +67,7 @@ These are unprocessed values directly acquired from sensors, devices and user in
 
 ## 2. INFORMATION – Structured data with contextual meaning
 
-This is raw data that has been processed, labeled, and timestamped to describe meaningful events and interactions within the system.
+This is raw data that has been processed, labeled and timestamped to describe meaningful events and interactions within the system.
 
 - “Visitor presence detected at 18:05:12” — triggered by ultrasonic sensor crossing proximity threshold
 - “Bluetooth connection established with authorized device AA:BB:CC:DD:EE:FF” — confirmed MAC match from whitelist
