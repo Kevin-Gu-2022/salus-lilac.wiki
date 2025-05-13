@@ -43,7 +43,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## Algorithm Schemes
 
 ## DIKW Pyramid Abstraction
-![DIKW Hierarchy](https://github.com/Microesque/LCD/tree/main/LCD%20Discrete%20Files/LCD)
+![DIKW Hierarchy](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwisdomjunkie.blog%2F2017%2F04%2F25%2Fdikw-hierarchy-understanding-the-concept-of-wisdom%2F&psig=AOvVaw1onBDnyFkVKCs3EgzSuB0e&ust=1747237818267000&source=images&cd=vfe&opi=89978449&ved=0CBYQjRxqFwoTCICE27vmoI0DFQAAAAAdAAAAABAU)
 
 ## Deliverables and Key Performance Indicators
 
