@@ -57,7 +57,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
   - Onboard to the STMicroelectronics B-L475E-IOT01A Discovery Board
   - Communicates over **I2C** with the STM32 microcontroller
   - Accessed via Zephyr's sensor API
-  - Sampled periodically or interrupt-based (e.g. 5–10 Hz)
+  - Sampled periodically (e.g. 5–10 Hz)
   - Threshold-based anomaly detection for:
     - Enclosure tampering
     - Magnetic lock manipulation
