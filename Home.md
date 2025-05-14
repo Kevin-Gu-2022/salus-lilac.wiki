@@ -109,7 +109,7 @@ These are unprocessed values directly acquired from sensors, devices and user in
 - Speaker activation data: tone ID and playback duration
 - Raw blockchain transaction data (event hash, timestamp)
 - Servo motor and speaker actuation signals
-- Admin user records: user ID, registered MAC address, and assigned role
+- Admin user records: user ID, registered MAC address and assigned role
 
 **Abstraction**: Isolated facts with no inherent context — just raw input streams.
 
