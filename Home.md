@@ -71,9 +71,9 @@ The dashboard is the user interface that provides a comprehensive view of the sy
   - Subscribes to an MQTT topic (e.g. `camera/capture`)
   - Triggered by the base node under the following conditions:
     - A visitor is detected by the **ultrasonic sensor** (proximity threshold met)
-    - An **access attempt** is in progress (authorized or unauthorized)
+    - An **access attempt** is in progress (authorised or unauthorised)
     - An **invalid passcode** is entered
-    - A **Bluetooth MAC mismatch** or **unauthorized user** is detected
+    - A **Bluetooth MAC mismatch** or **unauthorised user** is detected
     - A **tampering event** is inferred from the **magnetometer sensor**
   - Publishes the captured JPEG image via MQTT to the web dashboard
   - Supports optional features:
@@ -89,8 +89,8 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 ## DIKW Pyramid Abstraction
 ![DIKW Hierarchy](https://i.snipboard.io/LsTrme.jpg)
 
-### Scenario: Smart Entry System in Office/Warehouse/Home
-A secure and intelligent entry system uses sensors, Bluetooth, passcode authentication and blockchain logging to manage access for authorized users like employees or residents. The system monitors presence, authenticates users, captures images, logs events and responds autonomously to ensure both security and traceability.
+### Scenario: Smart Entry System in Home/Office/Warehouse
+A secure and intelligent entry system uses sensors, Bluetooth, passcode authentication and blockchain logging to manage access for authorised users like employees or residents. The system monitors presence, authenticates users, captures images, logs events and responds autonomously to ensure both security and traceability.
 
 ### 1. DATA – Raw signals collected from the system
 
@@ -118,7 +118,7 @@ These are unprocessed values directly acquired from sensors, devices and user in
 This is raw data that has been processed, labeled and timestamped to describe meaningful events and interactions within the system.
 
 - “Visitor presence detected at 18:05:12” — triggered by ultrasonic sensor crossing proximity threshold
-- “Bluetooth connection established with authorized device AA:BB:CC:DD:EE:FF” — confirmed MAC match from whitelist
+- “Bluetooth connection established with authorised device AA:BB:CC:DD:EE:FF” — confirmed MAC match from authorised list
 - “Passcode entry failed: Attempt 2 of 3” — incorrect input received from mobile node keypad
 - “Access granted: Servo motor activated to unlock door for user ‘Matt’ at 18:05:12” — verified MAC address + correct user passcode 
 - “Image captured during authentication attempt” — camera node triggered via MQTT on access event 
@@ -136,15 +136,13 @@ This is raw data that has been processed, labeled and timestamped to describe me
 At this level, the system understands why things are happening, combining multiple pieces of information to derive operational logic.
 
 - Correlating each detected Bluetooth MAC address with a stored user profile and assigned access permissions
-- Recognizing 3 consecutive failed passcode attempts as a probable intrusion  
+- Recognising consecutive failed passcode attempts as a probable intrusion  
 - Identifying tampering from sustained magnetic field anomalies in the absence of any Bluetooth connection or passcode input
-- Learning time-based access behaviors (e.g. Matt accesses the office daily at 8:30am)  
-- Correlating ultrasonic presence detection + authorized Bluetooth connection + valid passcode input = valid access event  
+- Correlating ultrasonic presence detection + authorised Bluetooth connection + valid passcode input = valid access event  
 - Associating camera image hashes with specific access attempts for traceability  
-- Detecting anomalies: e.g. image capture without a matching MAC address or keypad input, suggesting unauthorized presence
+- Detecting anomalies: e.g. image capture without a matching MAC address or keypad input, suggesting unauthorised presence
 - Linking speaker tone feedback to authentication outcomes to reinforce user interaction behavior
 - Matching admin configuration changes (e.g. user list updates) with timestamps and logged blockchain transactions
-- Analyzing failed authentication trends across multiple users or time periods to detect patterns of misuse or probing
 
 **Abstraction**: Information is now interpreted with meaning, linked across time and components to generate operational insights.
 
@@ -154,7 +152,7 @@ This is the highest layer, where the system or administrator makes proactive, in
 
 - Automatically revoke or suspend access privileges for users exhibiting suspicious behavior, such as repeated failed authentications combined with tampering indicators 
 - Send immediate alert to admin dashboard with captured image and user/device data  
-- Dynamically enforce access windows by restricting entry to known usage patterns (e.g. authorized time-of-day ranges per user)  
+- Dynamically enforce access windows by restricting entry to known usage patterns (e.g. authorised time-of-day ranges per user)  
 - Update blockchain with both event outcome and evidence (sensor values + images) for audit integrity  
 - Trigger system lockdown mode upon confirmed tampering (e.g. sustained magnetometer anomaly), blocking all access attempts until manually reset
 - Recommend passcode reset policy based on historical credential exposure  
