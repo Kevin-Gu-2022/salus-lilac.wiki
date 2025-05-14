@@ -42,7 +42,7 @@ The dashboard is the user interface that provides a comprehensive view of the sy
 - **Data Type**: Distance in centimeters (float)
 - **Integration**:
   - Mounted above or beside the entrance door.
-  - Connected to the base node (B-L475E-IOT01A) via **two GPIO pins**: 
+  - Connected to the base node (nRF52840 DK) via **two GPIO pins**: 
     - `TRIG`: Sends a 10 µs pulse
     - `ECHO`: Measures time of return signal
   - Sampling frequency: ~40 Hz
