@@ -158,6 +158,5 @@ This is the highest layer, where the system or administrator makes proactive, in
 - Trigger extended image capture or re-capture when entry patterns deviate from normal authentication behavior
 - Dynamically adjust sensor thresholds based on environmental feedback, time of day or sensor calibration drift  
 - Generate periodic system health and security summaries to notify administrators of anomalies or policy violations  
-- Restrict temporary user accounts to single-use or tightly time-bound MAC/device configurations  
 
 **Abstraction**: Knowledge is now applied to automate decisions, enforce security policies, and adapt system behavior — adding real-world value.
